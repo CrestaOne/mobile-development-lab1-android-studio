@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:orientation="vertical">
+
+    <!-- EditText с текстом по умолчанию из строкового ресурса. -->
+    <EditText
+        android:id="@+id/studentNameEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPersonName"
+        android:singleLine="true"
+        android:text="@string/student_name_group"
+        android:textColor="#424242"
+        android:textSize="16sp" />
+
+    <!-- ImageView с дефолтной иконкой приложения. -->
+    <ImageView
+        android:id="@+id/appIconImage"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/app_icon_description"
+        android:src="@android:drawable/sym_def_app_icon" />
+
+    <!-- Button с текстом ОК. -->
+    <Button
+        android:id="@+id/okButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#6200EE"
+        android:text="@string/ok"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
