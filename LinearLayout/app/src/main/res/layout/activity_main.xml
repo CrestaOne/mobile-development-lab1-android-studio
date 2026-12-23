@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- Задание 2: имя, фамилия и номер группы заданы в разметке. -->
+    <TextView
+        android:id="@+id/studentText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Вовк Глеб Алексеевич ПИз-241"
+        android:textColor="#424242"
+        android:textSize="14sp" />
+
+    <!-- Задание 2: стихотворение на русском языке задано в разметке. -->
+    <TextView
+        android:id="@+id/poemRussianText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Если б мишки были пчелами,\nТо они бы нипочём\nНикогда и не подумали\nТак высоко строить дом!"
+        android:textColor="#424242"
+        android:textSize="14sp" />
+
+    <!-- Задание 2: английский перевод берётся из res/values/strings.xml. -->
+    <TextView
+        android:id="@+id/poemEnglishText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/poem_english"
+        android:textColor="#757575"
+        android:textSize="14sp" />
+
+</LinearLayout>
