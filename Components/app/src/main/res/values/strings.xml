@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Components</string>
+    <string name="student_name_group">Вовк Глеб Алексеевич ПИз-241</string>
+    <string name="app_icon_description">Иконка приложения</string>
+    <string name="ok">ОК</string>
+</resources>
